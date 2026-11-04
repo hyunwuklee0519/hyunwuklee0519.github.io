@@ -15,7 +15,7 @@
       items:
         - Complex Valued Neural Networks [<b>First author</b>, <a href="https://dl.acm.org/doi/abs/10.1145/3613424.3614287">MICRO 2023</a>], [<b>First author</b>, <a href="https://ieeexplore.ieee.org/abstract/document/11133125">DAC 2025</a>]
         - Large Language Models [Co-author, <a href="https://ieeexplore.ieee.org/abstract/document/10818069">ICCD 2024</a>]
-        - Diffusion Models [<b>Co-First-author</b>, <a href="https://ieeexplore.ieee.org/abstract/document/10946815">HPCA 2025</a>][<a href="https://arxiv.org/pdf/2501.11211">arXiv</a>]
+        - Diffusion Models [<b>Co-First-author</b>, <a href="https://ieeexplore.ieee.org/abstract/document/10946815">HPCA 2025</a>][<a href="https://arxiv.org/pdf/2501.11211">arXiv</a>], [Co-author, Accepted in HPCA 2027]
         - Bit Serial Accelerator [Co-author, <a href="https://dl.acm.org/doi/full/10.1145/3725843.3756044">MICRO 2025</a>]
         - Data Format for Neural Network [Co-author, <a href="https://doi.org/10.1109/ISCA66397.2026.00175">ISCA 2026</a>]
     - title: GPU and GPU Memory Systems
@@ -52,6 +52,9 @@
 - title: Publication
   type: time_table
   contents:
+    - title: "Prism: Accelerating Video Diffusion Model via Pattern-Aware Reuse based Sparse Attention (Accepted)"
+      maindescription: Sungbin Kim, <b><u>Hyunwuk Lee</u></b>, Dongho Ha, Hyun Jae Oh, Sungwoo Kim, Junsung Kim, Ipoom Jeong, Yingyan (Celine) Lin, and Won Woo Ro
+      year: HPCA 2027
     - title: "SLGS: A Structure-Aware Scanline Renderer for Efficient 3D Gaussian Splatting (Accepted)"
       maindescription: Seunghyun Lee, Mingu Jung, Sungwoo Kim, Sungbin Kim, Dongho Ha, <b><u>Hyunwuk Lee</u></b>, Yingyan (Celine) Lin, and Won Woo Ro
       year: PACT 2026
