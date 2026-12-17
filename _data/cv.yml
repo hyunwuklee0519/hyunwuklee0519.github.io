@@ -23,7 +23,7 @@
         - Unified Memory Systems [Co-author, <a href="https://ieeexplore.ieee.org/abstract/document/10158179">ISPASS 2023</a>]
         - GPU Register Files [Co-author, <a href="https://www.sciencedirect.com/science/article/pii/S1383762124000894">JSA</a>, <a href="https://patents.google.com/patent/US12298901B2/en">Patent</a>] [Co-author, <a href="https://dl.acm.org/doi/10.1145/3665314.3670800">ISLPED 2024</a>]
         - Multi-GPU Data Transfer [Co-author, <a href="https://www.sciencedirect.com/science/article/pii/S1383762125000116">JSA</a>]
-        - 3D Gaussian Splatting Acceleration [Co-author, Accepted in PACT 2026]
+        - 3D Gaussian Splatting Acceleration [Co-author, <a href="https://pact2026.github.io/program/papers/pact26-final39.pdf">PACT 2026</a>]
     - title: Systems for Machine Learning
       items:
         - Super-Resolution AI Model Acceleration in Mobile SoC [Co-author, <a href="https://doi.org/10.1109/ISCA66397.2026.00134">ISCA 2026</a>]
@@ -55,7 +55,7 @@
     - title: "Prism: Accelerating Video Diffusion Model via Pattern-Aware Reuse based Sparse Attention (Accepted)"
       maindescription: Sungbin Kim, <b><u>Hyunwuk Lee</u></b>, Dongho Ha, Hyun Jae Oh, Sungwoo Kim, Junsung Kim, Ipoom Jeong, Yingyan (Celine) Lin, and Won Woo Ro
       year: HPCA 2027
-    - title: "SLGS: A Structure-Aware Scanline Renderer for Efficient 3D Gaussian Splatting (Accepted)"
+    - title: 'SLGS: A Structure-Aware Scanline Renderer for Efficient 3D Gaussian Splatting <a href="https://pact2026.github.io/program/papers/pact26-final39.pdf">[PDF]</a>'
       maindescription: Seunghyun Lee, Mingu Jung, Sungwoo Kim, Sungbin Kim, Dongho Ha, <b><u>Hyunwuk Lee</u></b>, Yingyan (Celine) Lin, and Won Woo Ro
       year: PACT 2026
     - title: 'SLICE: A Selective Local Inference Framework with Codec Exploitation for Accelerating Video Super-Resolution <a href="https://doi.org/10.1109/ISCA66397.2026.00134">[PDF]</a>'
